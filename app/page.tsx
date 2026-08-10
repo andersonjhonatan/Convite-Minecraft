@@ -1,4 +1,5 @@
 "use client";
+import "./portal.css";
 import {FormEvent,useEffect,useState} from "react";
 import {invitationConfig as config} from "./invitation-config";
 type Count={days:number;hours:number;minutes:number;seconds:number};
