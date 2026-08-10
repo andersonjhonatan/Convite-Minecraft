@@ -1,0 +1,3 @@
+import Link from "next/link";
+export const metadata={title:"Privacidade | Convite Minecraft",description:"Como os dados informados no convite demonstrativo são tratados."};
+export default function PrivacyPage(){return <main className="privacy-page"><div className="privacy-card"><p>K2 TECH • TRANSPARÊNCIA</p><h1>Privacidade</h1><p>Este convite é uma demonstração de portfólio. O nome e a quantidade informados permanecem somente no navegador e são usados para preparar a mensagem do WhatsApp.</p><h2>O que este site não faz</h2><ul><li>Não grava respostas em banco de dados.</li><li>Não instala ferramentas de rastreamento ou publicidade.</li><li>Não envia seus dados sem uma ação sua no WhatsApp.</li></ul><Link href="/">← Voltar para o convite</Link></div></main>}
